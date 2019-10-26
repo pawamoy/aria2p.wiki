@@ -1,0 +1,1 @@
+[Back to top](#) / [Back to home](https://github.com/pawamoy/aria2p/wiki) / [Official documentation](https://aria2p.readthedocs.io/)
